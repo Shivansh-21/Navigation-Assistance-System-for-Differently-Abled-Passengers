@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AI navigation assistance UI for differently-abled passengers." />
+    <title>Navigation Assistance System</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Navigation Assistance home">
+        <span class="brand-mark">NA</span>
+        <span>
+          <strong>NavAssist AI</strong>
+          <small>Accessible passenger guidance</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="navigation.html">Live Navigation</a>
+        <a href="analytics.html">Analytics</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme" title="Toggle theme">☾</button>
+        <a class="button button-primary" href="navigation.html">Start Navigation</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-section">
+        <div class="hero-media" aria-hidden="true">
+          <div class="route-grid"></div>
+          <div class="hero-beam"></div>
+          <div class="signal-panel">
+            <span class="pulse-dot"></span>
+            <span>Real-time guidance active</span>
+          </div>
+          <div class="map-node node-a"></div>
+          <div class="map-node node-b"></div>
+          <div class="map-node node-c"></div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">AI safety companion for public spaces</p>
+          <h1>Navigation Assistance System for Differently-Abled Passengers</h1>
+          <p>
+            A modern camera-guided interface that gives clear visual and spoken instructions for safer movement through stations, campuses, hospitals, and transport hubs.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="navigation.html">Launch Live Demo</a>
+            <a class="button button-secondary" href="analytics.html">View Safety Report</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band">
+        <div class="section-heading">
+          <p class="eyebrow">Core features</p>
+          <h2>Built for real-time assistive navigation</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">◎</span>
+            <h3>Live Detection UI</h3>
+            <p>Bounding boxes, object labels, safe-zone indicators, and direction status update continuously.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">◉</span>
+            <h3>Voice + Text Guidance</h3>
+            <p>Instructions are spoken and displayed together with cooldown logic to avoid repeated audio spam.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">◌</span>
+            <h3>Accessible Controls</h3>
+            <p>Large fonts, high contrast, voice-only mode, big buttons, and screen-reader friendly states.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">◇</span>
+            <h3>Safety Analytics</h3>
+            <p>Local demo logs summarize obstacle frequency, alerts, path safety, and recent guidance history.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2>Detect, reason, guide, repeat intelligently</h2>
+          <p class="lead">
+            The system identifies objects, checks the left, center, and right walking zones, ranks risk, and generates natural instructions like “Obstacle ahead, move left.”
+          </p>
+        </div>
+        <ol class="timeline">
+          <li><strong>Camera input</strong><span>Reads the passenger surroundings.</span></li>
+          <li><strong>AI detection</strong><span>Finds people, chairs, doors, stairs, bags, and blocked paths.</span></li>
+          <li><strong>Guidance engine</strong><span>Chooses stop, move left, move right, or safe path ahead.</span></li>
+          <li><strong>Accessible output</strong><span>Shows the instruction and speaks it in English or Hindi.</span></li>
+        </ol>
+      </section>
+
+      
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

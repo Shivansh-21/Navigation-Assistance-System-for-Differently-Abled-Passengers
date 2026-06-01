@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-05-26T09:00:00+05:30",
+    "event_type": "guidance",
+    "instruction": "Person detected ahead. Please move right carefully.",
+    "objects": ["person"],
+    "severity": "warning"
+  },
+  {
+    "timestamp": "2026-05-26T09:01:15+05:30",
+    "event_type": "emergency",
+    "instruction": "Emergency alert activated.",
+    "objects": [],
+    "severity": "critical"
+  }
+]

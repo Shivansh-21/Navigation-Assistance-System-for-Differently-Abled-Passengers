@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Live AI navigation guidance dashboard." />
+    <title>Live Navigation | NavAssist AI</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="navigation">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Navigation Assistance home">
+        <span class="brand-mark">NA</span>
+        <span>
+          <strong>NavAssist AI</strong>
+          <small>Live navigation console</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="analytics.html">Analytics</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme" title="Toggle theme">☾</button>
+        <button class="button button-danger" type="button" id="sosButton">SOS</button>
+      </div>
+    </header>
+
+    <main id="main" class="dashboard-layout">
+      <section class="camera-panel" aria-label="Live camera and detection preview">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Live navigation</p>
+            <h1>Passenger guidance view</h1>
+          </div>
+          <div class="status-chip" id="navigationStatus"><span class="pulse-dot"></span>Ready</div>
+        </div>
+
+        <div class="vision-stage" id="visionStage">
+          <video id="cameraVideo" autoplay muted playsinline></video>
+          <canvas id="visionCanvas" width="1280" height="720" aria-label="Detection overlay"></canvas>
+          <div class="stage-caption" id="stageCaption">Demo vision mode</div>
+        </div>
+
+        <div class="control-strip" aria-label="Navigation controls">
+          <button class="button button-primary" type="button" id="startButton">Start</button>
+          <button class="button button-secondary" type="button" id="stopButton">Stop</button>
+          <button class="button button-secondary" type="button" id="cameraButton">Camera</button>
+          <label class="select-control">
+            <span>Language</span>
+            <select id="languageSelect" aria-label="Guidance language">
+              <option value="en">English</option>
+              <option value="hi">Hindi</option>
+              <option value="both">Hindi + English</option>
+            </select>
+          </label>
+          <label class="select-control">
+            <span>Mode</span>
+            <select id="scenarioSelect" aria-label="Demo scenario">
+              <option value="auto">Auto demo</option>
+              <option value="person">Person ahead</option>
+              <option value="chair-left">Left blocked</option>
+              <option value="bag-right">Right blocked</option>
+              <option value="door-right">Door right</option>
+              <option value="stairs">Stairs ahead</option>
+              <option value="clear">Safe path</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <aside class="assistant-rail" aria-label="Guidance information">
+        <section class="instruction-panel" aria-live="polite">
+          <p class="eyebrow">Current instruction</p>
+          <h2 id="instructionText">Press Start to begin navigation.</h2>
+          <p id="explanationText">Guidance will appear here and speak aloud when the surroundings change.</p>
+          <div class="direction-meter" id="directionMeter">
+            <span>Left</span>
+            <strong>Ready</strong>
+            <span>Right</span>
+          </div>
+        </section>
+
+        <section class="object-panel">
+          <div class="panel-header compact">
+            <h2>Detected objects</h2>
+            <span id="fpsBadge">0 FPS</span>
+          </div>
+          <ul class="object-list" id="objectList">
+            <li>No objects detected yet.</li>
+          </ul>
+        </section>
+
+        <section class="access-panel">
+          <h2>Accessibility</h2>
+          <div class="toggle-grid">
+            <label><input type="checkbox" id="largeTextToggle" /> Large fonts</label>
+            <label><input type="checkbox" id="contrastToggle" /> High contrast</label>
+            <label><input type="checkbox" id="voiceOnlyToggle" /> Voice only</label>
+            <label><input type="checkbox" id="batteryToggle" /> Battery saver</label>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <dialog class="sos-dialog" id="sosDialog">
+      <h2>Emergency alert activated</h2>
+      <p>The alert has been saved in local demo logs. Please stay calm and ask nearby support staff for help.</p>
+      <button class="button button-primary" type="button" id="closeSos">Close</button>
+    </dialog>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/navigation.js"></script>
+  </body>
+</html>

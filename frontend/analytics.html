@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Navigation safety analytics dashboard." />
+    <title>Analytics | NavAssist AI</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="analytics">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Navigation Assistance home">
+        <span class="brand-mark">NA</span>
+        <span>
+          <strong>NavAssist AI</strong>
+          <small>Safety analytics</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="navigation.html">Live Navigation</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme" title="Toggle theme">☾</button>
+        <button class="button button-secondary" type="button" id="clearLogs">Clear Logs</button>
+      </div>
+    </header>
+
+    <main id="main" class="analytics-layout">
+      <section class="section-heading analytics-hero">
+        <p class="eyebrow">Safety report</p>
+        <h1>Navigation analytics dashboard</h1>
+        <p class="lead">Local demo metrics update from the live navigation page.</p>
+      </section>
+
+      <section class="metric-grid" aria-label="Navigation metrics">
+        <article class="metric-card">
+          <span>Total obstacles</span>
+          <strong id="totalObstacles">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>Guidance events</span>
+          <strong id="totalEvents">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>SOS alerts</span>
+          <strong id="totalAlerts">0</strong>
+        </article>
+        <article class="metric-card">
+          <span>Most common</span>
+          <strong id="commonObject">None</strong>
+        </article>
+      </section>
+
+      <section class="analytics-grid">
+        <article class="chart-panel">
+          <div class="panel-header compact">
+            <h2>Obstacle frequency</h2>
+            <span>Live demo data</span>
+          </div>
+          <div class="bar-chart" id="barChart"></div>
+        </article>
+
+        <article class="chart-panel">
+          <div class="panel-header compact">
+            <h2>Recent navigation logs</h2>
+            <span id="logCount">0 logs</span>
+          </div>
+          <div class="log-list" id="logList"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/analytics.js"></script>
+  </body>
+</html>
